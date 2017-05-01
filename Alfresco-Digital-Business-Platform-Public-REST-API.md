@@ -1,4 +1,5 @@
 Alfresco REST API v1 is available since **Alfresco Community Edition 201606** and onward or **Alfresco Content Services 5.2 EE** and onward 
+
 We strongly recommend to use the latest version of each edition i.e **Alfresco Community Edition 201704** or **Alfresco Content Services 5.2 EE**
 
 For more information about Alfresco REST API
