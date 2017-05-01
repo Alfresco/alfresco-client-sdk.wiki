@@ -16,3 +16,7 @@ There's also a series of blog post illustrating some usage
 - [Alfresco Java Client SDK - Part 9 - Queries & Search](https://community.alfresco.com/community/ecm/blog/2017/04/26/alfresco-java-client-sdk-usage-part-9)
 - [Alfresco Java Client SDK - Part 10 - People](https://community.alfresco.com/community/ecm/blog/2017/04/26/alfresco-java-client-sdk-usage-part-10)
 - [Alfresco Java Client SDK - Part 11 - Trashcan](https://community.alfresco.com/community/ecm/blog/2017/04/26/alfresco-java-client-sdk-usage-part-11)
+
+## Alfresco Governance Services Public REST API
+
+## Alfresco Process Services Public REST API
